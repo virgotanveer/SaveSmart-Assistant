@@ -1,0 +1,19 @@
+
+{
+  "name": "SaveSmart Budgeting Pro",
+  "short_name": "SaveSmart",
+  "description": "Sophisticated Android-inspired budgeting for liabilities and savings.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#065f46",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2341/2341103.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
